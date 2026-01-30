@@ -1,0 +1,13 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/", 
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@type": "DataDownload",
+  "name": "S0 | SUSDAT | Merged NORMAN Suspect List",
+  "url": "https://zenodo.org/record/2664078",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "https://zenodo.org/record/2664078",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "A merged list of over 40,000 chemical structures from various environmental suspect lists compiled by the NORMAN Network."
+}

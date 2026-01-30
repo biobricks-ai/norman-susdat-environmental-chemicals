@@ -1,0 +1,61 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "norman_susdat_id",
+      "description": "NORMAN Suspect List ID",
+      "dataType": "string"
+    },
+    {
+      "name": "name",
+      "@type": "schema:name",
+      "description": "Substance Name",
+      "dataType": "string"
+    },
+    {
+      "name": "cas_rn",
+      "@type": "cheminf:CHEMINF_000446",
+      "description": "CAS Registry Number",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES",
+      "dataType": "string"
+    },
+    {
+      "name": "stdinchi",
+      "@type": "cheminf:CHEMINF_000113",
+      "description": "Standard InChI",
+      "dataType": "string"
+    },
+    {
+      "name": "stdinchikey",
+      "@type": "cheminf:CHEMINF_000059",
+      "description": "Standard InChIKey",
+      "dataType": "string"
+    },
+    {
+      "name": "molecular_formula",
+      "@type": "cheminf:CHEMINF_000033",
+      "description": "Molecular Formula",
+      "dataType": "string"
+    },
+    {
+      "name": "daphnia_toxicity",
+      "description": "Daphnia toxicity data",
+      "dataType": "string"
+    },
+    {
+      "name": "lc50_48_hr_ug_l",
+      "@type": "obo:OBI_0001927",
+      "description": "LC50 48hr (ug/L)",
+      "unitCode": "ug/L"
+    }
+  ]
+}

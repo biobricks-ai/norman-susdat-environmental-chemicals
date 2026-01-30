@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 894b095b97be65b93f8ba376b2a6b42a
+      size: 634
+    outs:
+    - path: download/susdat.csv
+      hash: md5
+      md5: 75daf3fb27a471a127646e093233fd7a
+      size: 65924590
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/susdat.csv
+      hash: md5
+      md5: 75daf3fb27a471a127646e093233fd7a
+      size: 65924590
+    - path: stages/02_build.py
+      hash: md5
+      md5: aadb7aeae0926390e6a5b4f585dfd1f0
+      size: 2204
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 57603058f8da002f643f0cf54409a354
+      size: 29355652
